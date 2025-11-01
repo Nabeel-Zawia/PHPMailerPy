@@ -1,4 +1,3 @@
-# ph_mailer_py.py
 import smtplib
 import ssl
 import mimetypes
